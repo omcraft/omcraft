@@ -3,7 +3,7 @@
 I’m a Computer Science student who enjoys building things and learning how systems work.
 
 - 💻 Currently learning: Web development & backend  
-- 🛠️ Working with: JavaScript, HTML, Git & GitHub  
+- 🛠️ Working with: JavaScript, Node js, AWS  
 - ☁️ Exploring: Backend systems, APIs, databases, and AWS deployment  
 - 🤝 Open to: learning together and simple collaborations  
 
